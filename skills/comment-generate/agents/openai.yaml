@@ -1,0 +1,4 @@
+interface:
+  display_name: "Comment Generate"
+  short_description: "Draft Chinese and English comments and replies"
+  default_prompt: "Use $comment-generate to draft a reply with Chinese first and the corresponding English text second."

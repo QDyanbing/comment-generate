@@ -1,5 +1,5 @@
 ---
-name: bilingual-comment
+name: comment-generate
 description: Draft or polish comments and replies for GitHub issues, pull requests, discussions, and other conversations. Use when asked to write a comment, reply to someone, or revise a response for posting. Return a copyable Markdown preview with Chinese first and the corresponding English text second, separated by a horizontal rule.
 ---
 
